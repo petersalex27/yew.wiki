@@ -64,7 +64,8 @@ StrList : Uint -> Type where
 <hr />
 
 ### ... Termination Checking?
-The lack of common languages supporting dependent-types suggest deeper issues. A more thorough explanation of the problem can be found in [Background & Resources]
+The lack of common languages supporting dependent-types suggest deeper issues. A more thorough explanation of the problem can be found in [Background & Resources].
 
-[Background & Resources]:/petersalex27/yew/wiki/Background-and-Resources/#Termination-Totality-Checking
-<hr />
+- TODO
+
+[Background & Resources]:/petersalex27/yew/wiki/Background-and-Resources/#terminationtotality-checking
